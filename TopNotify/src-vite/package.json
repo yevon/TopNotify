@@ -3,8 +3,12 @@
   "private": false,
   "version": "0.0.0",
   "type": "module",
+  "engines": {
+    "node": "26.15.1"
+  },
   "scripts": {
-    "dev": "vite",
+    "predev": "bun scripts/check-dev-versions.mjs",
+    "dev": "bun --bun vite",
     "build": "vite build --emptyOutDir",
     "lint": "eslint .",
     "preview": "vite preview"
